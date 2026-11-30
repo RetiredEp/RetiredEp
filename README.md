@@ -1,8 +1,12 @@
 # Sridhar Reddy D
 
-I build web applications and like following a request all the way through the system. Three projects here explore that from different angles: booking a cab, issuing a university certificate, and delivering a chat message to everyone in a room.
+I build web apps and browser extensions. I like the parts you can follow end to end, from a rider requesting a cab to a movie screening reopening and an alert landing on my phone.
 
 ## Selected projects
+
+### BookMyShow Show Watcher · JavaScript, Chrome Extensions, ntfy
+
+I built two Chrome extensions to follow showtimes at Allu Cinemas and Prasads in Hyderabad. Three screenings can start at 8 AM at the same cinema, so the watchers use session IDs to tell them apart. When a sold-out show reopens, the phone alert names the movie, time and screen. [Explore the watchers](https://github.com/RetiredEp/bms-show-watcher)
 
 ### CabBros · React, Spring Boot, MySQL
 
